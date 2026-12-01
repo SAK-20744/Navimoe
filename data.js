@@ -231,7 +231,7 @@ const COOL_DUCKY = 'cool_ducky';
 addItem({n: COOL_DUCKY, nEn: 'Cool Ducky', nZh: '酷酷鸭', nJa: 'クールダック', c: G_BODY, r: G_R6, s:G_SP_NATURALIS, sip: G_SIP_R6, hp1: 52560, power: 35, b: BONUS_GADGET_10, sl: SLOT_123});
 
 const IRON_MAIDEN = 'iron_maiden';
-addItem({n: IRON_MAIDEN, nEn: 'Iron Maiden', nZh: '铁娘子', nJa: 'アイアンメイデン', c: G_BODY, r: G_R6, s:G_SP_MECHA, hp1: 48120, power: 35, b: BONUS_WHEEL_15, sl: SLOT_222});
+addItem({n: IRON_MAIDEN, nEn: 'Iron Maiden', nZh: '铁娘子', nJa: 'アイアンメイデン', c: G_BODY, r: G_R6, s:G_SP_MECHA, hp1: 57744, power: 40, b: BONUS_WHEEL_15, sl: SLOT_222});
 
 const POPSICLE_BEAST = 'popsicle_beast';
 addItem({n: POPSICLE_BEAST, nEn: 'Popsicle Beast', nZh: '冰棒野兽', nJa: 'アイスキャンデー・ビースト', c: G_BODY, r: G_R6, s:G_SP_GLUTTONY, hp1: 44713, power: 45, b: BONUS_WEAPON_10, sl: SLOT_421});
@@ -357,7 +357,7 @@ const BENTO_DRONE = 'bento_drone';
 addItem({n: BENTO_DRONE, nEn: 'Bento Drone', nZh: '便当无人机', nJa: 'キャラ弁ドローン', c: G_WEAPON, r: G_R6, s: G_SP_GLUTTONY, atk1: 9000, mHp1: 30000, power: -10, cl: G_CL_MINION, b: BONUS_GADGET_10});
 
 const BLAZING_DRAGON = 'blazing_dragon';
-addItem({n: BLAZING_DRAGON, nEn: 'Blazing Dragon', nZh: '烈焰巨龙', nJa: 'ブレイジングドラゴン', c: G_WEAPON, r: G_R6, s: G_SP_MECHA, atk1: 12285, power: -10, cl: G_CL_SPECIAL, b: BONUS_BODY_10});
+addItem({n: BLAZING_DRAGON, nEn: 'Blazing Dragon', nZh: '烈焰巨龙', nJa: 'ブレイジングドラゴン', c: G_WEAPON, r: G_R6, s: G_SP_MECHA, atk1: 14742, power: -10, cl: G_CL_SPECIAL, b: BONUS_BODY_10});
 
 const KAPPA_DRONE = 'kappa_drone';
 addItem({n: KAPPA_DRONE, nEn: 'Kappa Drone', nZh: 'KAPPA无人机', nJa: 'カッパドローン', c: G_WEAPON, r: G_R6, s: G_SP_NATURALIS, sip: G_SIP_R6, atk1: 8000, mHp1: 11000, power: -10, cl: G_CL_MINION, b: BONUS_WEAPON_10});
@@ -470,7 +470,7 @@ const DOZER_DOUBLE_BLADE = 'dozer_double_blade';
 addItem({n: DOZER_DOUBLE_BLADE, nEn: 'Dozer Double Blade', nZh: '双刃推土机', nJa: 'ドーザーダブルブレード', c: G_WEAPON, r: G_R2, atk1: 3500, power: -10, cl: G_CL_MELEE});
 
 const DRAGON_MORTAR = 'dragon_mortar';
-addItem({n: DRAGON_MORTAR, nEn: 'Dragon Mortar', nZh: '龙头炮', nJa: 'ドラゴン迫撃砲', c: G_WEAPON, r: G_R2, atk1: 2800, power: -15, cl: G_CL_RANGED});
+addItem({n: DRAGON_MORTAR, nEn: 'Dragon Mortar', nZh: '龙头炮', nJa: 'ドラゴン迫撃砲', c: G_WEAPON, r: G_R2, atk1: 2800, power: -10, cl: G_CL_RANGED});
 
 const BIG_BOY = 'big_boy';
 addItem({n: BIG_BOY, nEn: 'Big Boy', nZh: '大男孩', nJa: 'ビッグボーイ', c: G_WEAPON, r: G_R2, atk1: 3500, power: -10, cl: G_CL_RANGED});
@@ -533,10 +533,10 @@ const SPACE_KNOB = 'space_knob';
 addItem({n: SPACE_KNOB, nEn: 'Space Knob', nZh: '太空旋钮轮', nJa: 'スペースノブ', c: G_WHEEL, r: G_R6, s: G_SP_MECHA, hp1: 8260, b: BONUS_BODY_10});
 
 const BIG_PUMPKIN_WHEEL = 'big_pumpkin_wheel';
-addItem({n: BIG_PUMPKIN_WHEEL, nEn: 'Big Pumpkin Wheel', nZh: '大南瓜车轮', nJa: 'ビッグパンプキンホイール', c: G_WHEEL, r: G_R6, s: G_SP_GLUTTONY, hp1: 8260, atk1: 1750, b: BONUS_WEAPON_10});
+addItem({n: BIG_PUMPKIN_WHEEL, nEn: 'Big Pumpkin Wheel', nZh: '大南瓜车轮', nJa: 'ビッグパンプキンホイール', c: G_WHEEL, r: G_R6, s: G_SP_GLUTTONY, hp1: 9912, atk1: 2100, b: BONUS_WEAPON_10});
 
 const SMALL_PUMPKIN_WHEEL = 'small_pumpkin_wheel';
-addItem({n: SMALL_PUMPKIN_WHEEL, nEn: 'Small Pumpkin Wheel', nZh: '小南瓜车轮', nJa: 'スモールパンプキンホイール', c: G_WHEEL, r: G_R6, s: G_SP_GLUTTONY, hp1: 7670, atk1: 1250, b: BONUS_WEAPON_10});
+addItem({n: SMALL_PUMPKIN_WHEEL, nEn: 'Small Pumpkin Wheel', nZh: '小南瓜车轮', nJa: 'スモールパンプキンホイール', c: G_WHEEL, r: G_R6, s: G_SP_GLUTTONY, hp1: 9204, atk1: 1500, b: BONUS_WEAPON_10});
 
 const COCONUT_KNOB = 'coconut_knob';
 addItem({n: COCONUT_KNOB, nEn: 'Coconut Knob', nZh: '椰子旋钮轮', nJa: 'ココナットノブ', c: G_WHEEL, r: G_R6, s: G_SP_NATURALIS, hp1: 9440, b: BONUS_GADGET_25});
