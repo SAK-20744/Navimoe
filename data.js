@@ -39,12 +39,15 @@ const G_SP_MECHA = 'group_sp_mecha';
 const G_SP_NATURALIS = 'group_sp_naturalis';
 const G_SP_GLUTTONY = 'group_sp_gluttony';
 const G_SP_SPORTY = 'group_sp_sporty';
+const G_SP_APEX = 'group_sp_apex';
 
 // Bonus
 const BONUS_BODY_10 = {c: G_BODY, p: 10};
 const BONUS_BODY_20 = {c: G_BODY, p: 20};
 const BONUS_WEAPON_10 = {c: G_WEAPON, p: 10};
 const BONUS_WEAPON_15 = {c: G_WEAPON, p: 15};
+const BONUS_WEAPON_25 = {c: G_WEAPON, p: 25};
+const BONUS_WEAPON_50 = {c: G_WEAPON, p: 50};
 const BONUS_WHEEL_10 = {c: G_WHEEL, p: 10};
 const BONUS_WHEEL_15 = {c: G_WHEEL, p: 15};
 const BONUS_WHEEL_25 = {c: G_WHEEL, p: 25};
