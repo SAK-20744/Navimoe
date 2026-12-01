@@ -18,7 +18,7 @@ const formatSponsor = (sponsor) => {
   } else if (sponsor == G_SP_SPORTY) {
     return 'Sporty LLC';
   } else if (sponsor == G_SP_APEX) {
-    return 'Apex';
+    return 'Apex Parts';
 };
 
 const formatPower = (power) => {
