@@ -350,7 +350,7 @@ const BATS = 'bats';
 addItem({n: BATS, nEn: 'Bats', nZh: '蝙蝠', nJa: 'コウモリ', c: G_WEAPON, r: G_R6, s: G_SP_NATURALIS, atk1: 8000, mHp1: 11000, power: -10, cl: G_CL_MINION, b: BONUS_BODY_10});
 
 const SEA_MONSTER = 'sea_monster';
-addItem({n: SEA_MONSTER, nEn: 'Sea Monster', nZh: '海怪', nJa: 'シーモンスター', c: G_WEAPON, r: G_R6, s: G_SP_NATURALIS, atk1: 10500, mHp1: 20000, power: -15, cl: G_CL_MINION, b: BONUS_WEAPON_10});
+addItem({n: SEA_MONSTER, nEn: 'Sea Monster', nZh: '海怪', nJa: 'シーモンスター', c: G_WEAPON, r: G_R6, s: G_SP_NATURALIS, atk1: 12600, mHp1: 24000, power: -10, cl: G_CL_MINION, b: BONUS_WEAPON_10});
 
 // SIP changed
 const BENTO_DRONE = 'bento_drone';
