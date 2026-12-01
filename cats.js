@@ -467,7 +467,7 @@ const runCatsBuddy = () => {
         rows.push('Bonus: ' + info.bodyBonusPct + '% body, ' + info.weaponBonusPct + '% weapon, ' +
                   info.wheelBonusPct + '% wheels, ' + info.gadgetBonusPct + '% gadgets');
         let row = 'Sponsor: +' + info.sponsorBonusPct + '% ';
-        for (const sponsor of [G_SP_MECHA, G_SP_NATURALIS, G_SP_GLUTTONY, G_SP_SPORTY]) {
+        for (const sponsor of [G_SP_MECHA, G_SP_NATURALIS, G_SP_GLUTTONY, G_SP_SPORTY, G_SP_APEX]) {
           for (let i = 0; i < info.sponsorCounts[sponsor]; ++i) {
             row += '<img src="' + sponsorImage(sponsor) + '" class="sponsor-img" />'
           }
