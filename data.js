@@ -404,10 +404,10 @@ const DOUBLE_CATCUS = 'double_catcus';
 addItem({n: DOUBLE_CATCUS, nEn: 'Double Catcus', nZh: '双头猫咪仙人掌', nJa: 'ダブルネコサボテン', c: G_WEAPON, r: G_R5, atk1: 3500, power: -10, cl: G_CL_MELEE, b: BONUS_BODY_10});
 
 const GYRO_SPIRIT = 'gyro_spirit';
-addItem({n: GYRO_SPIRIT, nEn: 'Gyro Spirit', nZh: '陀螺精神', nJa: 'ジャイロスピリット', c: G_WEAPON, r: G_R5, atk1: 5500, power: -10, cl: G_CL_RANGED, b: BONUS_WEAPON_15});
+addItem({n: GYRO_SPIRIT, nEn: 'Gyro Spirit', nZh: '陀螺精神', nJa: 'ジャイロスピリット', c: G_WEAPON, r: G_R5, atk1: 5500, power: -5, cl: G_CL_RANGED, b: BONUS_WEAPON_15});
 
 const HORNS_OF_RAGE = 'horns_of_rage';
-addItem({n: HORNS_OF_RAGE, nEn: 'Horns of Rage', nZh: '愤怒之角', nJa: '怒りのホーン', c: G_WEAPON, r: G_R5, atk1: 4500, power: -10, cl: G_CL_SPECIAL, b: BONUS_WEAPON_10});
+addItem({n: HORNS_OF_RAGE, nEn: 'Horns of Rage', nZh: '愤怒之角', nJa: '怒りのホーン', c: G_WEAPON, r: G_R5, atk1: 5400, power: -5, cl: G_CL_SPECIAL, b: BONUS_WEAPON_10});
 
 const CAT_MINE = 'cat_mine';
 addItem({n: CAT_MINE, nEn: 'Cat\'s Mine', nZh: '猫咪地雷炮', nJa: 'CAT地雷', c: G_WEAPON, r: G_R5, atk1: 3750, power: -10, cl: G_CL_AUTO_AIM, b: BONUS_GADGET_20});
@@ -722,7 +722,7 @@ const FLUE = 'flue';
 addItem({n: FLUE, nEn: 'Flue', nZh: '烟道', nJa: 'フルー', c: G_GADGET, r: G_R4, hp1: 4720, power: -5, cl: G_CL_RANGED});
 
 const SKULL_GOBLET = 'skull_goblet';
-addItem({n: SKULL_GOBLET, nEn: 'Skull Goblet', nZh: '骷髅酒杯', nJa: 'スカルゴブレット', c: G_GADGET, r: G_R4, hp1: 5900, power: -5, cl: G_CL_SPECIAL});
+addItem({n: SKULL_GOBLET, nEn: 'Skull Goblet', nZh: '骷髅酒杯', nJa: 'スカルゴブレット', c: G_GADGET, r: G_R4, hp1: 7080, power: -5, cl: G_CL_SPECIAL});
 
 const ELECTRIC_LASSO = 'electric_lasso';
 addItem({n: ELECTRIC_LASSO, nEn: 'Electric Lasso', nZh: '带电套索', nJa: '電気投げ縄', c: G_GADGET, r: G_R4, hp1: 4720, power: -5, cl: G_CL_RANGED});
