@@ -206,6 +206,7 @@ function CarBuilder() {
     sponsorCounts[G_SP_NATURALIS] = computeSponsorCounts(G_SP_NATURALIS);
     sponsorCounts[G_SP_GLUTTONY] = computeSponsorCounts(G_SP_GLUTTONY);
     sponsorCounts[G_SP_SPORTY] = computeSponsorCounts(G_SP_SPORTY);
+    sponsorCounts[G_SP_APEX] = computeSponsorCounts(G_SP_APEX);
     const sponsorBonusPct = Object.keys(sponsorCounts).map((k) => sponsorCounts[k]).reduce((out, elem) => out + (elem >= 3 ? (elem - 3) * 5 + 10 : 0), 0);
 
     let hp = bodyHp * (1 + bodyBonusPct / 100) + wheelHp * (1 + wheelBonusPct / 100) + gadgetHp * (1 + gadgetBonusPct / 100);
