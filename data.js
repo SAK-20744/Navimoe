@@ -485,6 +485,9 @@ const SANTAS_DOUBLE_ROCKET = 'santas_double_rocket';
 addItem({n: SANTAS_DOUBLE_ROCKET, nEn: 'Santa\'s Double Rocket', nZh: '圣诞老人的双火箭', nJa: 'サンタのダブルロケット', c: G_WEAPON, r: G_R2, atk1: 1750, power: -5, cl: G_CL_RANGED});
 
 // Weapons R1
+const APEX_ICE_CREAM_MACE = 'apex_ice_cream_mace';
+addItem({n: APEX_ICE_CREAM_MACE, nEn: 'Apex Ice Cream Mace', nZh: '顶点 冰激凌瓦斯', nJa: '頂点 アイスクリームこん棒', c: G_WEAPON, r: G_R1, s: G_SP_APEX, atk1: 2000, power: -5, cl: G_CL_MELEE, b: BONUS_WEAPON_50});
+
 const ICE_CREAM_MACE = 'ice_cream_mace';
 addItem({n: ICE_CREAM_MACE, nEn: 'Ice Cream Mace', nZh: '冰激凌瓦斯', nJa: 'アイスクリームこん棒', c: G_WEAPON, r: G_R1, atk1: 2000, power: -5, cl: G_CL_MELEE});
 
