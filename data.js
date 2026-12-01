@@ -240,7 +240,7 @@ const PHANTOM_CIRCUS = 'phantom_circus';
 addItem({n: PHANTOM_CIRCUS, nEn: 'Phantom Circus', nZh: '幻影马戏团', nJa: 'ファントムサーカス', c: G_BODY, r: G_R6, s: G_SP_GLUTTONY, hp1: 46088, power: 40, b: BONUS_GADGET_20, sl: SLOT_203});
 
 const RAM = 'ram';
-addItem({n: RAM, nEn: 'R.A.M.', nZh: 'R.A.M.', nJa: 'R.A.M.', c: G_BODY, r: G_R6, s:G_SP_MECHA, hp1: 32568, power: 35, b: BONUS_WEAPON_10, sl: SLOT_331});
+addItem({n: RAM, nEn: 'R.A.M.', nZh: 'R.A.M.', nJa: 'R.A.M.', c: G_BODY, r: G_R6, s:G_SP_MECHA, hp1: 32568, power: 40, b: BONUS_WEAPON_10, sl: SLOT_332});
 
 const SCHRODINTECH = 'schrodintech'; 
 addItem({n: SCHRODINTECH, nEn: 'Schrodintech', nZh: '薛定谔科技', nJa: 'シュレーディンテック', c: G_BODY, r: G_R6, s:G_SP_MECHA, hp1: 40329, power: 40, b: BONUS_GADGET_10, sl: SLOT_223});
