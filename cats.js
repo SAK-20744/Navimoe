@@ -5,7 +5,6 @@ const formatCategory = (category) => category.replace(/^group_(.)/, function(mat
 });
 
 const formatRarity = (rarity) => rarity.replace(/^.*(\d).*$/, 'R$1');
-
 const formatSponsor = (sponsor) => {
   if (sponsor == G_SP_NONE) {
     return 'None';
