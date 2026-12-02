@@ -543,8 +543,7 @@ const runCatsBuddy = () => {
       const setUpdateCb = (cb) => {
         updateCb = cb;
       };
-
-      // The callback to update when an option is updated.
+]
       let updateCb;
       let optionsDiv;
 
