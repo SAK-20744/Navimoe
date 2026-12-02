@@ -723,9 +723,6 @@ const STOP_SIGN = 'stop_sign';
 addItem({n: STOP_SIGN, nEn: 'Stop Sign', nZh: '停止标志', nJa: '停止標識', c: G_GADGET, r: G_R5, hp1: 4720, power: -10, b: BONUS_WEAPON_10, cl: G_CL_SPECIAL,});
 
 // Gadgets R4
-const APEX_MAGIC_LAMP = 'apex_magic_lamp';
-addItem({n: APEX_MAGIC_LAMP, nEn: 'Apex Magic Lamp', nZh: '顶点 魔法灯', nJa: '頂点 魔法のランプ', c: G_GADGET, r: G_R3, hp1: 2360, power: -5, cl: G_CL_SPECIAL, b: BONUS_BODY_25, b: BONUS_GADGET_25, b: BONUS_WHEEL_25});
-
 const FLUE = 'flue';
 addItem({n: FLUE, nEn: 'Flue', nZh: '烟道', nJa: 'フルー', c: G_GADGET, r: G_R4, hp1: 4720, power: -5, cl: G_CL_RANGED});
 
@@ -736,6 +733,9 @@ const ELECTRIC_LASSO = 'electric_lasso';
 addItem({n: ELECTRIC_LASSO, nEn: 'Electric Lasso', nZh: '带电套索', nJa: '電気投げ縄', c: G_GADGET, r: G_R4, hp1: 4720, power: -5, cl: G_CL_RANGED});
 
 // Gadgets R3
+const APEX_MAGIC_LAMP = 'apex_magic_lamp';
+addItem({n: APEX_MAGIC_LAMP, nEn: 'Apex Magic Lamp', nZh: '顶点 魔法灯', nJa: '頂点 魔法のランプ', c: G_GADGET, r: G_R3, s: G_SP_APEX, hp1: 2360, power: -5, cl: G_CL_SPECIAL, b: BONUS_BODY_25, b: BONUS_GADGET_25, b: BONUS_WHEEL_25});
+
 const ELECTRIFIED_BARBED_WIRE = 'electrified_barbed_wire';
 addItem({n: ELECTRIFIED_BARBED_WIRE, nEn: 'Electrified Barbed Wire', nZh: '带电铁丝网', nJa: '電流有刺鉄線', c: G_GADGET, r: G_R3, hp1: 4720, power: -5, cl: G_CL_MELEE});
 
