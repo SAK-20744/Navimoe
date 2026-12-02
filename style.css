@@ -466,3 +466,28 @@ html[data-theme="sakura"] { --muted:#526d85; --control:#f8f4fa; --hover:#e9e1f0;
 @media (max-width:767px), (max-width:1000px) and (pointer:coarse) {
  html[data-theme="nebula"] #lineup-table tr:has(td):not(.selected) { background:linear-gradient(100deg,#251735,#182d43); }
 }
+
+/* Stable desktop geometry across filtering, sorting and selection. */
+@media (min-width:768px) and (pointer:fine), (min-width:1001px) {
+ html { overflow-y:scroll; scrollbar-gutter:stable; }
+ .left-pane { scrollbar-gutter:stable; }
+ .right-pane { box-sizing:border-box; min-width:0; }
+ #lineup-table { table-layout:fixed; width:100%; min-width:780px; }
+ html[data-theme] #lineup-table tr > :nth-child(1) { width:7%; box-sizing:border-box; }
+ html[data-theme] #lineup-table tr > :nth-child(2) { width:20%; box-sizing:border-box; }
+ html[data-theme] #lineup-table tr > :nth-child(3) { width:10%; box-sizing:border-box; }
+ html[data-theme] #lineup-table tr > :nth-child(4) { width:6%; box-sizing:border-box; }
+ html[data-theme] #lineup-table tr > :nth-child(5) { width:18%; box-sizing:border-box; }
+ html[data-theme] #lineup-table tr > :nth-child(6) { width:13%; box-sizing:border-box; }
+ html[data-theme] #lineup-table tr > :nth-child(7) { width:10%; box-sizing:border-box; }
+ html[data-theme] #lineup-table tr > :nth-child(8) { width:6%; box-sizing:border-box; }
+ html[data-theme] #lineup-table tr > :nth-child(9) { width:10%; box-sizing:border-box; }
+ html[data-theme] #lineup-table :is(td,th) { overflow-wrap:anywhere; vertical-align:middle; padding:10px 6px; }
+ html[data-theme] #lineup-table td:first-child { padding:4px; }
+ html[data-theme] #lineup-table .item-img { display:block; margin:auto; width:64px; height:64px; max-width:100%; object-fit:contain; }
+ #lineup > .container:last-child { overflow-x:auto; }
+ #filters .filter th { box-sizing:border-box; width:84px; min-width:84px; }
+ #filters .filter td { white-space:nowrap; }
+ .car-info { padding-right:80px; overflow-wrap:anywhere; }
+}
+.rarity-img,.sponsor-img { vertical-align:middle; width:18px; object-fit:contain; }
