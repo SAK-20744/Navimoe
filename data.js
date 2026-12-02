@@ -70,6 +70,7 @@ const SLOT_232 = {weapon: 2, wheel: 3, gadget: 2};
 const SLOT_233 = {weapon: 2, wheel: 3, gadget: 3};
 const SLOT_321 = {weapon: 3, wheel: 2, gadget: 1};
 const SLOT_331 = {weapon: 3, wheel: 3, gadget: 1};
+const SLOT_332 = {weapon: 3, wheel: 3, gadget: 2};
 const SLOT_322 = {weapon: 3, wheel: 2, gadget: 2};
 const SLOT_421 = {weapon: 4, wheel: 2, gadget: 1};
 
