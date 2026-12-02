@@ -473,7 +473,7 @@ const runCatsBuddy = () => {
           }
         }
         rows.push(row);
-        const s = rows.join('<br>');
+        const s = rows.map((row, i) => '<div class="car-stat car-stat-' + i + '">' + row + '</div>').join('');
         carInfoDiv.innerHTML = s;
       };
 
@@ -572,7 +572,7 @@ const runCatsBuddy = () => {
         if (!slots) {
           return '';
         }
-        return 'Weapon: ' + slots.weapon + '<br>Wheel: ' + slots.wheel + '<br>Gadget: ' + slots.gadget;
+        return '<span class="slot-count">Weapon: ' + slots.weapon + '</span><span class="slot-count">Wheel: ' + slots.wheel + '</span><span class="slot-count">Gadget: ' + slots.gadget + '</span>';
       };
 
       const addItem = (lineupItem) => {
