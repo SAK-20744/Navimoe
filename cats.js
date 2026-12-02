@@ -28,11 +28,8 @@ const formatPower = (power) => {
   return power;
 };
 
-const formatBonus = (bonus) => {
-  if (!bonus) {
-    return '';
-  }
-  return formatCategory(bonus.c) + ' +' + bonus.p + '%';
+const formatBonus = (bonuses) => {
+  return bonuses.map(bonus => (bonus.c == G_HP ? 'HP' : formatCategory(bonus.c)) + ' +' + bonus.p + '%').join('<br>');
 };
 
 const formatClass = (cl) => {
@@ -189,14 +186,15 @@ function CarBuilder() {
     const powerSupply = items.reduce((out, elem) => elem.item().power() > 0 ? out + elem.item().power() : out, 0);
     const powerConsumption = items.reduce((out, elem) => elem.item().power() < 0 ? out - elem.item().power() : out, 0);
 
-    const bodyBonusPct =
-        items.reduce((out, elem) => elem.item().bonus() != null && elem.item().bonus().c == G_BODY ? out + elem.item().bonus().p : out, 0);
-    const weaponBonusPct =
-        items.reduce((out, elem) => elem.item().bonus() != null && elem.item().bonus().c == G_WEAPON ? out + elem.item().bonus().p : out, 0);
-    const wheelBonusPct =
-        items.reduce((out, elem) => elem.item().bonus() != null && elem.item().bonus().c == G_WHEEL ? out + elem.item().bonus().p : out, 0);
-    const gadgetBonusPct =
-        items.reduce((out, elem) => elem.item().bonus() != null && elem.item().bonus().c == G_GADGET ? out + elem.item().bonus().p : out, 0);
+    const computeBonusPct = (category) => {
+      return items.reduce((out, elem) => out + elem.item().bonus().reduce(
+          (sum, bonus) => bonus.c == category ? sum + bonus.p : sum, 0), 0);
+    };
+    const bodyBonusPct = computeBonusPct(G_BODY);
+    const weaponBonusPct = computeBonusPct(G_WEAPON);
+    const wheelBonusPct = computeBonusPct(G_WHEEL);
+    const gadgetBonusPct = computeBonusPct(G_GADGET);
+    const hpBonusPct = computeBonusPct(G_HP);
 
     const sponsorCounts = {};
     const computeSponsorCounts = (sponsor) => {
@@ -209,7 +207,7 @@ function CarBuilder() {
     sponsorCounts[G_SP_APEX] = computeSponsorCounts(G_SP_APEX);
     const sponsorBonusPct = Object.keys(sponsorCounts).map((k) => sponsorCounts[k]).reduce((out, elem) => out + (elem >= 3 ? (elem - 3) * 5 + 10 : 0), 0);
 
-    let hp = bodyHp * (1 + bodyBonusPct / 100) + wheelHp * (1 + wheelBonusPct / 100) + gadgetHp * (1 + gadgetBonusPct / 100);
+    let hp = bodyHp * (1 + (bodyBonusPct + hpBonusPct) / 100) + wheelHp * (1 + (wheelBonusPct + hpBonusPct) / 100) + gadgetHp * (1 + (gadgetBonusPct + hpBonusPct) / 100);
     let atk = weaponAtk * (1 + weaponBonusPct / 100) + wheelAtk * (1 + wheelBonusPct / 100);
     hp *= 1 + sponsorBonusPct / 100;
     atk *= 1 + sponsorBonusPct / 100;
@@ -228,8 +226,8 @@ function CarBuilder() {
               ? wheelBonusPct
               : elem.item().category() == G_GADGET
                   ? gadgetBonusPct
-                  : 1;
-      hp = hp * (1 + bonusPct / 100) * (1 + sponsorBonusPct / 100);
+                  : 0;
+      hp = hp * (1 + (bonusPct + hpBonusPct) / 100) * (1 + sponsorBonusPct / 100);
       messages.push('HP: ' + Math.floor(hp));
 
       bonusPct = elem.item().category() == G_WEAPON ? weaponBonusPct : elem.item().category() == G_WHEEL ? wheelBonusPct : 1;
@@ -290,6 +288,7 @@ function CarBuilder() {
       weaponBonusPct: weaponBonusPct,
       wheelBonusPct, wheelBonusPct,
       gadgetBonusPct: gadgetBonusPct,
+      hpBonusPct: hpBonusPct,
 
       hoverMessages: hoverMessages,
 
@@ -465,7 +464,8 @@ const runCatsBuddy = () => {
                   currentTotalWithColor(info.numGadgets, info.numGadgetSlots) + ' gadgets'
         );
         rows.push('Bonus: ' + info.bodyBonusPct + '% body, ' + info.weaponBonusPct + '% weapon, ' +
-                  info.wheelBonusPct + '% wheels, ' + info.gadgetBonusPct + '% gadgets');
+                  info.wheelBonusPct + '% wheels, ' + info.gadgetBonusPct + '% gadgets' +
+                   (info.hpBonusPct ? ', ' + info.hpBonusPct + '% HP' : ''));
         let row = 'Sponsor: +' + info.sponsorBonusPct + '% ';
         for (const sponsor of [G_SP_MECHA, G_SP_NATURALIS, G_SP_GLUTTONY, G_SP_SPORTY, G_SP_APEX]) {
           for (let i = 0; i < info.sponsorCounts[sponsor]; ++i) {

@@ -42,6 +42,8 @@ const G_SP_SPORTY = 'group_sp_sporty';
 const G_SP_APEX = 'group_sp_apex';
 
 // Bonus
+const G_HP = 'group_hp';
+const BONUS_HP_25 = {c: G_HP, p: 25};
 const BONUS_BODY_10 = {c: G_BODY, p: 10};
 const BONUS_BODY_20 = {c: G_BODY, p: 20};
 const BONUS_BODY_25 = {c: G_BODY, p: 25};
@@ -204,7 +206,10 @@ const createItem = (item) => {
         return mapToLevelBySip(this.mHp1(), level, sip);
       },
       power: function() { return this.data.power || 0 },
-      bonus: function() { return this.data.b },
+      bonus: function() {
+        if (!this.data.b) return [];
+        return Array.isArray(this.data.b) ? this.data.b : [this.data.b];
+      },
       slots: function() { return this.data.sl },
       sip: function() {
         return this.data.sip ? this.data.sip : rarityToDefaultSip(this.rarity())
@@ -734,7 +739,7 @@ addItem({n: ELECTRIC_LASSO, nEn: 'Electric Lasso', nZh: '带电套索', nJa: '�
 
 // Gadgets R3
 const APEX_MAGIC_LAMP = 'apex_magic_lamp';
-addItem({n: APEX_MAGIC_LAMP, nEn: 'Apex Magic Lamp', nZh: '顶点 魔法灯', nJa: '頂点 魔法のランプ', c: G_GADGET, r: G_R3, s: G_SP_APEX, hp1: 2360, power: -5, cl: G_CL_SPECIAL, b: BONUS_BODY_25, b: BONUS_GADGET_25, b: BONUS_WHEEL_25});
+addItem({n: APEX_MAGIC_LAMP, nEn: 'Apex Magic Lamp', nZh: '顶点 魔法灯', nJa: '頂点 魔法のランプ', c: G_GADGET, r: G_R3, s: G_SP_APEX, hp1: 2360, power: -5, cl: G_CL_SPECIAL, b: BONUS_HP_25});
 
 const ELECTRIFIED_BARBED_WIRE = 'electrified_barbed_wire';
 addItem({n: ELECTRIFIED_BARBED_WIRE, nEn: 'Electrified Barbed Wire', nZh: '带电铁丝网', nJa: '電流有刺鉄線', c: G_GADGET, r: G_R3, hp1: 4720, power: -5, cl: G_CL_MELEE});
