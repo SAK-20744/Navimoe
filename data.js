@@ -44,6 +44,7 @@ const G_SP_APEX = 'group_sp_apex';
 // Bonus
 const BONUS_BODY_10 = {c: G_BODY, p: 10};
 const BONUS_BODY_20 = {c: G_BODY, p: 20};
+const BONUS_BODY_25 = {c: G_BODY, p: 25};
 const BONUS_WEAPON_10 = {c: G_WEAPON, p: 10};
 const BONUS_WEAPON_15 = {c: G_WEAPON, p: 15};
 const BONUS_WEAPON_25 = {c: G_WEAPON, p: 25};
@@ -486,7 +487,7 @@ const SANTAS_DOUBLE_ROCKET = 'santas_double_rocket';
 addItem({n: SANTAS_DOUBLE_ROCKET, nEn: 'Santa\'s Double Rocket', nZh: '圣诞老人的双火箭', nJa: 'サンタのダブルロケット', c: G_WEAPON, r: G_R2, atk1: 1750, power: -5, cl: G_CL_RANGED});
 
 // Weapons R1
-const APEX_ICE_CREAM_MACE = 'apex_ice_cream_mace';
+const APEX_ICE_CREAM_MACE = 'ice_cream_mace';
 addItem({n: APEX_ICE_CREAM_MACE, nEn: 'Apex Ice Cream Mace', nZh: '顶点 冰激凌瓦斯', nJa: '頂点 アイスクリームこん棒', c: G_WEAPON, r: G_R1, s: G_SP_APEX, atk1: 2000, power: -5, cl: G_CL_MELEE, b: BONUS_WEAPON_50});
 
 const ICE_CREAM_MACE = 'ice_cream_mace';
@@ -722,6 +723,9 @@ const STOP_SIGN = 'stop_sign';
 addItem({n: STOP_SIGN, nEn: 'Stop Sign', nZh: '停止标志', nJa: '停止標識', c: G_GADGET, r: G_R5, hp1: 4720, power: -10, b: BONUS_WEAPON_10, cl: G_CL_SPECIAL,});
 
 // Gadgets R4
+const APEX_MAGIC_LAMP = 'magic_lamp';
+addItem({n: APEX_MAGIC_LAMP, nEn: 'Apex Magic Lamp', nZh: '顶点 魔法灯', nJa: '頂点 魔法のランプ', c: G_GADGET, r: G_R3, hp1: 2360, power: -5, cl: G_CL_SPECIAL, b: BONUS_BODY_25, b: BONUS_GADGET_25, b: BONUS_WHEEL_25});
+
 const FLUE = 'flue';
 addItem({n: FLUE, nEn: 'Flue', nZh: '烟道', nJa: 'フルー', c: G_GADGET, r: G_R4, hp1: 4720, power: -5, cl: G_CL_RANGED});
 
@@ -745,7 +749,7 @@ const LOTUS = 'lotus';
 addItem({n: LOTUS, nEn: 'Lotus', nZh: '莲花', nJa: '蓮', c: G_GADGET, r: G_R3, hp1: 2360, power: 5, cl: G_CL_SPECIAL});
 
 const MAGIC_LAMP = 'magic_lamp';
-addItem({n: MAGIC_LAMP, nEn: 'Magic_lamp', nZh: '魔法灯', nJa: '魔法のランプ', c: G_GADGET, r: G_R3, hp1: 2360, power: -5, cl: G_CL_SPECIAL});
+addItem({n: MAGIC_LAMP, nEn: 'Magic Lamp', nZh: '魔法灯', nJa: '魔法のランプ', c: G_GADGET, r: G_R3, hp1: 2360, power: -5, cl: G_CL_SPECIAL});
 
 const NANOBOTS_STATION = 'nanobots_station';
 addItem({n: NANOBOTS_STATION, nEn: 'Nanobots Station', nZh: '纳米机器人站', nJa: 'ナノボットステーション', c: G_GADGET, r: G_R3, hp1: 4720, power: -5, cl: G_CL_SPECIAL});
