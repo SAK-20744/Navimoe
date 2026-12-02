@@ -158,3 +158,30 @@ button {
   border-radius: 4px;
   z-index: 1000;
 }
+
+
+/* Theme toggle */
+.disclaimer { display: flex; align-items: center; gap: 12px; }
+.disclaimer > span { flex: 1; }
+#theme-toggle { flex-shrink: 0; padding: 0 12px; border: 1px solid #a0a0b5; border-radius: 6px; cursor: pointer; }
+#theme-toggle:focus-visible { outline: 2px solid #5899f5; outline-offset: 2px; }
+html[data-theme="dark"] { color-scheme: dark; background: #14171d; color: #e5e9f0; }
+html[data-theme="dark"] body { background: #14171d; color: #e5e9f0; }
+html[data-theme="dark"] .disclaimer { background: #1d222b; color: #c2cad7; }
+html[data-theme="dark"] th,
+html[data-theme="dark"] td,
+html[data-theme="dark"] .disclaimer,
+html[data-theme="dark"] .spacer,
+html[data-theme="dark"] div.car { border-color: #3b4351; }
+html[data-theme="dark"] table { background: #1b2028; }
+html[data-theme="dark"] th { background: #293241; color: #edf2fa; }
+html[data-theme="dark"] tr.selected,
+html[data-theme="dark"] td.selected { background: #254766; color: #f0f7ff; }
+html[data-theme="dark"] button,
+html[data-theme="dark"] input,
+html[data-theme="dark"] select { background: #242c38; color: #e5e9f0; border: 1px solid #515d70; border-radius: 4px; }
+html[data-theme="dark"] button:hover { background: #35465d; }
+html[data-theme="dark"] .color-less { color: #eac75c; }
+html[data-theme="dark"] .color-matched { color: #70db94; }
+html[data-theme="dark"] .color-over { color: #ff8585; }
+html[data-theme="dark"] .tap-tip { background: #303a49; border: 1px solid #515d70; }

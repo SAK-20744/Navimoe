@@ -1,8 +1,32 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <title>Navimoe</title>
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('navimoe-theme') === 'light') {
+          document.documentElement.dataset.theme = 'light';
+        }
+      } catch (e) {}
+      document.addEventListener('DOMContentLoaded', function () {
+        const toggle = document.getElementById('theme-toggle');
+        function sync() {
+          const dark = document.documentElement.dataset.theme === 'dark';
+          toggle.textContent = dark ? '☀ Light mode' : '☾ Dark mode';
+          toggle.setAttribute('aria-pressed', String(dark));
+        }
+        toggle.addEventListener('click', function () {
+          const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+          document.documentElement.dataset.theme = theme;
+          try { localStorage.setItem('navimoe-theme', theme); } catch (e) {}
+          sync();
+        });
+        sync();
+      });
+    })();
+  </script>
   <link href="style.css" rel="stylesheet" type="text/css" />
   <script src="jquery-3.6.1.min.js"></script>
   <script src="common.js"></script>
@@ -10,7 +34,7 @@
   <script src="cats.js"></script>
 </head>
 <body>
-  <div class="disclaimer">Disclaimer: Navimoe C.A.T.S. Buddy is not an official tool. The contents are best-effort and may contain errors. <b>This site is now maintained by SAK26.</b></div>
+  <div class="disclaimer"><span>Disclaimer: Navimoe C.A.T.S. Buddy is not an official tool. The contents are best-effort and may contain errors. <b>This site is now maintained by SAK26.</b></span><button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="true">☀ Light mode</button></div>
   <div class="left-pane">
     <div id="car-builder" class="container">
       <span>Build your car from selected items. </span><button id="build-new-car">Build new car</button>
