@@ -542,7 +542,7 @@ const runCatsBuddy = () => {
       const setUpdateCb = (cb) => {
         updateCb = cb;
       };
-]
+
       let updateCb;
       let optionsDiv;
 
