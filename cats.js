@@ -583,7 +583,7 @@ const runCatsBuddy = () => {
         if (item.class() != G_CL_NONE) {
           category += '<br>(' + formatClass(item.class()) + ')';
         }
-        const rs = '<img src="' + item.rarityImage() + '" class="rarity-img" />' + '<img src="' + item.sponsorImage() + '" class="sponsor-img" />';
+        const rs = '<img src="' + item.rarityImage() + '" class="rarity-img" />' + (item.sponsorImage() ? '<img src="' + item.sponsorImage() + '" class="sponsor-img" />' : '');
         let hp = formatNumber(item.hpMax()) + ' / ' + formatNumber(item.hp1());
         if (item.mHp1() != 0) {
           hp += '<br>(' + formatNumber(item.mHpMax()) + ' / ' + formatNumber(item.mHp1()) + ')';
