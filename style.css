@@ -160,28 +160,60 @@ button {
 }
 
 
-/* Theme toggle */
+/* Theme selector */
 .disclaimer { display: flex; align-items: center; gap: 12px; }
 .disclaimer > span { flex: 1; }
-#theme-toggle { flex-shrink: 0; padding: 0 12px; border: 1px solid #a0a0b5; border-radius: 6px; cursor: pointer; }
+#theme-toggle { flex-shrink: 0; padding: 6px 12px; border: 1px solid #a0a0b5; border-radius: 6px; cursor: pointer; }
 #theme-toggle:focus-visible { outline: 2px solid #5899f5; outline-offset: 2px; }
-html[data-theme="dark"] { color-scheme: dark; background: #14171d; color: #e5e9f0; }
-html[data-theme="dark"] body { background: #14171d; color: #e5e9f0; }
-html[data-theme="dark"] .disclaimer { background: #1d222b; color: #c2cad7; }
-html[data-theme="dark"] th,
-html[data-theme="dark"] td,
-html[data-theme="dark"] .disclaimer,
-html[data-theme="dark"] .spacer,
-html[data-theme="dark"] div.car { border-color: #3b4351; }
-html[data-theme="dark"] table { background: #1b2028; }
-html[data-theme="dark"] th { background: #293241; color: #edf2fa; }
-html[data-theme="dark"] tr.selected,
-html[data-theme="dark"] td.selected { background: #254766; color: #f0f7ff; }
-html[data-theme="dark"] button,
-html[data-theme="dark"] input,
-html[data-theme="dark"] select { background: #242c38; color: #e5e9f0; border: 1px solid #515d70; border-radius: 4px; }
-html[data-theme="dark"] button:hover { background: #35465d; }
-html[data-theme="dark"] .color-less { color: #eac75c; }
-html[data-theme="dark"] .color-matched { color: #70db94; }
-html[data-theme="dark"] .color-over { color: #ff8585; }
-html[data-theme="dark"] .tap-tip { background: #303a49; border: 1px solid #515d70; }
+
+/* Dark and sepia share layout refinements, not image filters. */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #101114; --surface: #191b21; --stripe: #1d2027;
+  --header: #252831; --ink: #e7e9ef; --muted: #aeb6c5;
+  --line: #343740; --control: #242832; --selected: #294b70;
+  --hover: #262f3c; --accent: #8bbcff; --warn: #eac75c;
+  --good: #70db94; --bad: #ff8585;
+}
+html[data-theme="sepia"] {
+  color-scheme: light;
+  --bg: #f3ead8; --surface: #faf3e5; --stripe: #f5ecdb;
+  --header: #e3d3b8; --ink: #594633; --muted: #75634e;
+  --line: #cbb99c; --control: #f7eddb; --selected: #dcc49b;
+  --hover: #eee0c7; --accent: #86551f; --warn: #886000;
+  --good: #32683e; --bad: #a33131;
+}
+html:is([data-theme="dark"], [data-theme="sepia"]),
+html:is([data-theme="dark"], [data-theme="sepia"]) body {
+  background: var(--bg); color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  font-size: 14px; line-height: 1.45;
+}
+html:is([data-theme="dark"], [data-theme="sepia"]) .disclaimer {
+  background: var(--surface); color: var(--muted); font-size: 12px;
+}
+html:is([data-theme="dark"], [data-theme="sepia"]) :is(th, td, .disclaimer, .spacer, div.car) { border-color: var(--line); }
+html:is([data-theme="dark"], [data-theme="sepia"]) table { background: var(--surface); }
+html:is([data-theme="dark"], [data-theme="sepia"]) th { background: var(--header); font-weight: 600; }
+html:is([data-theme="dark"], [data-theme="sepia"]) #lineup-table { width: 100%; font-variant-numeric: tabular-nums; }
+html:is([data-theme="dark"], [data-theme="sepia"]) #lineup-table td { border-left: 0; border-right: 0; }
+html:is([data-theme="dark"], [data-theme="sepia"]) #lineup-table tr:nth-child(even):not(.selected) { background: var(--stripe); }
+html:is([data-theme="dark"], [data-theme="sepia"]) #lineup-table tr:not(.selected):hover { background: var(--hover); }
+html:is([data-theme="dark"], [data-theme="sepia"]) .filter table { border-collapse: separate; border-spacing: 4px; background: transparent; }
+html:is([data-theme="dark"], [data-theme="sepia"]) .filter :is(th, td) { padding: 6px 10px; border-radius: 6px; background: var(--surface); }
+html:is([data-theme="dark"], [data-theme="sepia"]) .filter th { background: var(--header); }
+html:is([data-theme="dark"], [data-theme="sepia"]) .filter td { cursor: pointer; }
+html:is([data-theme="dark"], [data-theme="sepia"]) .filter td:not(.selected):hover { background: var(--hover); }
+html:is([data-theme="dark"], [data-theme="sepia"]) :is(tr.selected, td.selected, .filter td.selected) { background: var(--selected); color: var(--ink); }
+html:is([data-theme="dark"], [data-theme="sepia"]) :is(button, input, select) {
+  background: var(--control); color: var(--ink); border: 1px solid var(--line);
+  border-radius: 6px; font-family: inherit;
+}
+html:is([data-theme="dark"], [data-theme="sepia"]) button { cursor: pointer; }
+html:is([data-theme="dark"], [data-theme="sepia"]) button:hover { background: var(--hover); }
+html:is([data-theme="dark"], [data-theme="sepia"]) :is(button, input, select):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+html:is([data-theme="dark"], [data-theme="sepia"]) .color-less { color: var(--warn); }
+html:is([data-theme="dark"], [data-theme="sepia"]) .color-matched { color: var(--good); }
+html:is([data-theme="dark"], [data-theme="sepia"]) .color-over { color: var(--bad); }
+html:is([data-theme="dark"], [data-theme="sepia"]) .tap-tip { background: var(--header); color: var(--ink); border: 1px solid var(--line); }
+html:is([data-theme="dark"], [data-theme="sepia"]) .item-img { border-radius: 5px; }

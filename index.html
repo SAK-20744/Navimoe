@@ -1,29 +1,24 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <title>Navimoe</title>
   <script>
     (function () {
+      const themes = ['light', 'dark', 'sepia'];
       try {
-        if (localStorage.getItem('navimoe-theme') === 'light') {
-          document.documentElement.dataset.theme = 'light';
-        }
+        const saved = localStorage.getItem('navimoe-theme');
+        if (themes.includes(saved)) document.documentElement.dataset.theme = saved;
       } catch (e) {}
       document.addEventListener('DOMContentLoaded', function () {
-        const toggle = document.getElementById('theme-toggle');
-        function sync() {
-          const dark = document.documentElement.dataset.theme === 'dark';
-          toggle.textContent = dark ? '☀ Light mode' : '☾ Dark mode';
-          toggle.setAttribute('aria-pressed', String(dark));
-        }
-        toggle.addEventListener('click', function () {
-          const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        const picker = document.getElementById('theme-toggle');
+        picker.value = document.documentElement.dataset.theme;
+        picker.addEventListener('change', function () {
+          const theme = picker.value;
+          if (!themes.includes(theme)) return;
           document.documentElement.dataset.theme = theme;
           try { localStorage.setItem('navimoe-theme', theme); } catch (e) {}
-          sync();
         });
-        sync();
       });
     })();
   </script>
@@ -34,7 +29,7 @@
   <script src="cats.js"></script>
 </head>
 <body>
-  <div class="disclaimer"><span>Disclaimer: Navimoe C.A.T.S. Buddy is not an official tool. The contents are best-effort and may contain errors. <b>This site is now maintained by SAK26.</b></span><button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="true">☀ Light mode</button></div>
+  <div class="disclaimer"><span>Disclaimer: Navimoe C.A.T.S. Buddy is not an official tool. The contents are best-effort and may contain errors. <b>This site is now maintained by SAK26.</b></span><select id="theme-toggle" aria-label="Color theme"><option value="light">☀ Light</option><option value="dark">☾ Dark</option><option value="sepia">◉ Sepia</option></select></div>
   <div class="left-pane">
     <div id="car-builder" class="container">
       <span>Build your car from selected items. </span><button id="build-new-car">Build new car</button>
