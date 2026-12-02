@@ -476,6 +476,9 @@ addItem({n: SPIKE_STRIKE, nEn: 'Spike Strike', nZh: '突刺', nJa: 'スパイク
 const DOZER_DOUBLE_BLADE = 'dozer_double_blade';
 addItem({n: DOZER_DOUBLE_BLADE, nEn: 'Dozer Double Blade', nZh: '双刃推土机', nJa: 'ドーザーダブルブレード', c: G_WEAPON, r: G_R2, atk1: 3500, power: -10, cl: G_CL_MELEE});
 
+const APEX_DRAGON_MORTAR = 'apex_dragon_mortar';
+addItem({n: APEX_DRAGON_MORTAR, nEn: 'Apex Dragon Mortar', nZh: '顶点 龙头炮', nJa: '頂点 ドラゴン迫撃砲', c: G_WEAPON, r: G_R2, s: G_SP_APEX, atk1: 2800, power: -15, cl: G_CL_RANGED, b: BONUS_WEAPON_25});
+
 const DRAGON_MORTAR = 'dragon_mortar';
 addItem({n: DRAGON_MORTAR, nEn: 'Dragon Mortar', nZh: '龙头炮', nJa: 'ドラゴン迫撃砲', c: G_WEAPON, r: G_R2, atk1: 2800, power: -10, cl: G_CL_RANGED});
 
@@ -730,6 +733,9 @@ addItem({n: STOP_SIGN, nEn: 'Stop Sign', nZh: '停止标志', nJa: '停止標識
 // Gadgets R4
 const FLUE = 'flue';
 addItem({n: FLUE, nEn: 'Flue', nZh: '烟道', nJa: 'フルー', c: G_GADGET, r: G_R4, hp1: 4720, power: -5, cl: G_CL_RANGED});
+
+const APEX_SKULL_GOBLET = 'apex_skull_goblet';
+addItem({n: APEX_SKULL_GOBLET, nEn: 'Apex Skull Goblet', nZh: '顶点 骷髅酒杯', nJa: '頂点 スカルゴブレット', c: G_GADGET, r: G_R4, s: G_SP_APEX, hp1: 7080, power: -5, cl: G_CL_SPECIAL, b: BONUS_HP_25});
 
 const SKULL_GOBLET = 'skull_goblet';
 addItem({n: SKULL_GOBLET, nEn: 'Skull Goblet', nZh: '骷髅酒杯', nJa: 'スカルゴブレット', c: G_GADGET, r: G_R4, hp1: 7080, power: -5, cl: G_CL_SPECIAL});
