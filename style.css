@@ -217,3 +217,29 @@ html:is([data-theme="dark"], [data-theme="sepia"]) .color-matched { color: var(-
 html:is([data-theme="dark"], [data-theme="sepia"]) .color-over { color: var(--bad); }
 html:is([data-theme="dark"], [data-theme="sepia"]) .tap-tip { background: var(--header); color: var(--ink); border: 1px solid var(--line); }
 html:is([data-theme="dark"], [data-theme="sepia"]) .item-img { border-radius: 5px; }
+
+/* Refined workspace spacing for modern themes. */
+html:is([data-theme="dark"], [data-theme="sepia"]) .left-pane {
+  box-sizing: border-box; padding: 12px; border-right: 1px solid var(--line);
+}
+html:is([data-theme="dark"], [data-theme="sepia"]) .left-pane > .container {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  padding: 14px; margin-bottom: 12px;
+}
+html:is([data-theme="dark"], [data-theme="sepia"]) .left-pane > .spacer,
+html:is([data-theme="dark"], [data-theme="sepia"]) #lineup > .spacer { display: none; }
+html:is([data-theme="dark"], [data-theme="sepia"]) #filters {
+  margin: 12px 20px; padding: 10px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 10px; overflow-x: auto;
+}
+html:is([data-theme="dark"], [data-theme="sepia"]) #lineup > .container:last-child {
+  padding-top: 0; padding-bottom: 20px; overflow-x: auto;
+}
+html:is([data-theme="dark"], [data-theme="sepia"]) #lineup-table {
+  border-collapse: separate; border-spacing: 0; border: 1px solid var(--line);
+  border-radius: 10px; overflow: hidden;
+}
+html:is([data-theme="dark"], [data-theme="sepia"]) #lineup-table th { border: 0; border-bottom: 1px solid var(--line); }
+html:is([data-theme="dark"], [data-theme="sepia"]) #lineup-table td { border-top: 0; }
+html:is([data-theme="dark"], [data-theme="sepia"]) #lineup-table tr:last-child td { border-bottom: 0; }
+html:is([data-theme="dark"], [data-theme="sepia"]) #level-mapper :is(input, select) { margin: 4px; padding: 4px; }
